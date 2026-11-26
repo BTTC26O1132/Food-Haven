@@ -1,1 +1,1 @@
-visit live restaurant website
+[Visit Live Restaurant Website](https://netlify.app)
